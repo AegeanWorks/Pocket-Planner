@@ -22,5 +22,11 @@
     "pocket_planner.py"
   ],
   "ui_checked_at": "2026-11-14",
-  "ui_source": "detected"
+  "ui_source": "detected",
+  "archived": true,
+  "archived_at": "2026-11-14",
+  "archive_reason": "Development concluded; feature-complete and delivered, no further work planned",
+  "archive_repo": "AegeanWorks/Pocket-Planner",
+  "archive_description": "[ARCHIVED] A local-first task manager for capturing, prioritizing, and completing work from a fast terminal workflow.",
+  "archive_origin": "projects/Pocket-Planner"
 }
